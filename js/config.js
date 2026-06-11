@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   email: "jayson@foshansunray.com",
   whatsapp: "8617666506204",
   address: "Room 1014, Xin Quan Building, Southwest Street, Sanshui District, Foshan City",
-  formEndpoint: "https://formspree.io/f/YOUR_ID", // TODO: replace with your Formspree endpoint after signing up
+  formEndpoint: "https://formspree.io/f/xjgdeevo",
   domain: "https://foshansunray.com",
 };
 
